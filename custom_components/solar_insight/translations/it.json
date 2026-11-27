@@ -1,0 +1,107 @@
+{
+  "title": "Solar Insight",
+  "config": {
+    "step": {
+      "user": {
+        "title": "Il tuo impianto",
+        "description": "Prototipo locale per flussi e analisi. Usa i dati già presenti in Home Assistant.",
+        "data": {
+          "name": "Nome nella barra laterale"
+        }
+      },
+      "sensors": {
+        "title": "Sorgenti locali",
+        "description": "Prima collega Huawei Solar o la tua sorgente locale a Home Assistant. Nessuna nuova connessione all’inverter verrà aperta. Scegli sensori dello stesso impianto. Casa = uscita AC inverter − rete (con immissione positiva), se non scegli un sensore casa. I contatori energia sono facoltativi.",
+        "data": {
+          "solar_power": "Potenza FV (ingresso pannelli)",
+          "home_power": "Potenza consumo casa (se già presente)",
+          "inverter_power": "Potenza AC inverter (se manca consumo casa)",
+          "grid_power": "Potenza rete con segno",
+          "battery_power": "Potenza batteria (facoltativa)",
+          "battery_soc": "Percentuale carica batteria (facoltativa)",
+          "solar_energy": "Energia FV cumulativa (facoltativa)",
+          "home_energy": "Energia casa cumulativa (facoltativa)",
+          "import_energy": "Energia prelevata cumulativa (facoltativa)",
+          "export_energy": "Energia immessa cumulativa (facoltativa)",
+          "charge_energy": "Energia carica batteria cumulativa (facoltativa)",
+          "discharge_energy": "Energia scarica batteria cumulativa (facoltativa)",
+          "grid_sign": "Convenzione segno rete",
+          "battery_sign": "Convenzione segno batteria"
+        }
+      }
+    },
+    "error": {
+      "required_sensor": "Seleziona il sensore richiesto.",
+      "home_or_inverter": "Seleziona consumo casa oppure potenza AC inverter.",
+      "invalid_power": "Serve un sensore disponibile in W o kW.",
+      "invalid_energy": "Serve un contatore disponibile Wh/kWh/MWh con state_class total o total_increasing.",
+      "invalid_soc": "Serve un sensore percentuale disponibile tra 0 e 100.",
+      "recursive_source": "Scegli un sensore sorgente, non una misura creata da Solar Insight."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Sorgenti locali",
+        "description": "Prima collega Huawei Solar o la tua sorgente locale a Home Assistant. Nessuna nuova connessione all’inverter verrà aperta. Scegli sensori dello stesso impianto. Casa = uscita AC inverter − rete (con immissione positiva), se non scegli un sensore casa. I contatori energia sono facoltativi.",
+        "data": {
+          "solar_power": "Potenza FV (ingresso pannelli)",
+          "home_power": "Potenza consumo casa (se già presente)",
+          "inverter_power": "Potenza AC inverter (se manca consumo casa)",
+          "grid_power": "Potenza rete con segno",
+          "battery_power": "Potenza batteria (facoltativa)",
+          "battery_soc": "Percentuale carica batteria (facoltativa)",
+          "solar_energy": "Energia FV cumulativa (facoltativa)",
+          "home_energy": "Energia casa cumulativa (facoltativa)",
+          "import_energy": "Energia prelevata cumulativa (facoltativa)",
+          "export_energy": "Energia immessa cumulativa (facoltativa)",
+          "charge_energy": "Energia carica batteria cumulativa (facoltativa)",
+          "discharge_energy": "Energia scarica batteria cumulativa (facoltativa)",
+          "grid_sign": "Convenzione segno rete",
+          "battery_sign": "Convenzione segno batteria"
+        }
+      }
+    },
+    "error": {
+      "required_sensor": "Seleziona il sensore richiesto.",
+      "home_or_inverter": "Seleziona consumo casa oppure potenza AC inverter.",
+      "invalid_power": "Serve un sensore disponibile in W o kW.",
+      "invalid_energy": "Serve un contatore disponibile Wh/kWh/MWh con state_class total o total_increasing.",
+      "invalid_soc": "Serve un sensore percentuale disponibile tra 0 e 100.",
+      "recursive_source": "Scegli un sensore sorgente, non una misura creata da Solar Insight."
+    }
+  },
+  "entity": {
+    "sensor": {
+      "solar": {
+        "name": "Fotovoltaico"
+      },
+      "home": {
+        "name": "Consumo casa"
+      },
+      "grid": {
+        "name": "Rete (positivo immissione)"
+      },
+      "battery": {
+        "name": "Batteria (positivo carica)"
+      },
+      "soc": {
+        "name": "Carica batteria"
+      }
+    }
+  },
+  "selector": {
+    "grid_sign": {
+      "options": {
+        "positive_export": "Positivo = immissione",
+        "positive_import": "Positivo = prelievo"
+      }
+    },
+    "battery_sign": {
+      "options": {
+        "positive_charge": "Positivo = carica",
+        "positive_discharge": "Positivo = scarica"
+      }
+    }
+  }
+}
