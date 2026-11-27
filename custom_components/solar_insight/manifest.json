@@ -1,0 +1,19 @@
+{
+  "domain": "solar_insight",
+  "name": "Solar Insight (prototipo)",
+  "version": "0.1.0-alpha.1",
+  "config_flow": true,
+  "integration_type": "service",
+  "iot_class": "calculated",
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom"
+  ],
+  "requirements": [],
+  "codeowners": [
+    "@stexsq"
+  ],
+  "documentation": "https://github.com/stexsq/solar-insight",
+  "issue_tracker": "https://github.com/stexsq/solar-insight/issues"
+}
