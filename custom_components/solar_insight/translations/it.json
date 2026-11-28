@@ -4,7 +4,7 @@
     "step": {
       "user": {
         "title": "Il tuo impianto",
-        "description": "Prototipo locale per flussi e analisi. Usa i dati già presenti in Home Assistant.",
+        "description": "Prototipo locale per flussi e analisi. Usa i dati già presenti in Home Assistant. Prima della lettura locale, riserva nel router un IP per inverter o dongle tramite MAC address e mantieni lo stesso IP nella sorgente Huawei/Modbus di HA.",
         "data": {
           "name": "Nome nella barra laterale"
         }
