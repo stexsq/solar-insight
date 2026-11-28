@@ -15,6 +15,16 @@ Componente sperimentale per Home Assistant: configurazione dei sensori da interf
 
 ## Prerequisiti e limiti
 
+### Indirizzo di rete stabile
+
+**Prima di configurare la lettura locale, assegna un IP stabile e riservato a inverter o dongle.**
+
+Per la lettura locale, inverter o dongle devono avere un indirizzo IP stabile e riservato. Preferisci DHCP sul dispositivo e una prenotazione nel router associata al suo MAC, usando lo stesso IP nella sorgente Huawei/Modbus di HA. Se imposti un IP statico sul dispositivo, escludilo dal pool DHCP o riservalo nel router per evitare conflitti. Solar Insight usa i sensori esistenti e non aggiorna automaticamente l’indirizzo della sorgente quando cambia.
+
+Una prenotazione DHCP evita cambi di indirizzo, ma non risolve interruzioni Wi-Fi o perdita di alimentazione. Dopo riavvii di router e dispositivo, verifica che le letture continuino ad aggiornarsi.
+
+### Sensori e misure
+
 Huawei Solar o un'altra configurazione locale deve già fornire i dati. Occorrono potenza FV e potenza rete, più consumo casa oppure potenza AC inverter. Per ricavare casa, il contatore deve misurare l'intero punto di scambio e l'inverter deve essere l'unico generatore AC considerato: più inverter o generatori richiedono sensori aggregati adeguati.
 
 Per rete: positivo immissione oppure positivo prelievo. Per batteria: positivo carica oppure positivo scarica. Confermare i segni con una situazione nota; il software non può dedurli con certezza dai soli numeri.
