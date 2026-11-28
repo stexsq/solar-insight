@@ -38,9 +38,9 @@ Disinstallazione: rimuovere la voce da Dispositivi e servizi, poi la cartella de
 
 - Collaudo reale dei flussi di configurazione, opzioni, riavvio, rinomina entità, disinstallazione e utenti non amministratori.
 - Collaudo su più impianti, firmware, assenza batteria, indisponibilità contatore, segni opposti, unità diverse e più installazioni.
-- Verifica compatibilità e requisiti HACS/hassfest; aggiungere URL reali di documentazione e assistenza e responsabili del repository al manifest. Il repository non è ancora pubblicato e tali campi non vengono inventati.
+- Completare validazione HACS/hassfest e collaudo su una seconda installazione indipendente.
 - Riconoscimento assistito dei sensori Huawei, gestione aggregazioni, diagnostica dati fermi e riepiloghi energetici di periodo.
-- Scelta di marchio, licenza, diritti di tutti gli asset, canale vendita, aggiornamenti e supporto.
+- Miglioramento della documentazione, degli aggiornamenti e del supporto; licenza MIT e icona originale incluse.
 - L'AI resta fuori da questa versione.
 
 ## Controlli locali
